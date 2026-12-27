@@ -1,7 +1,7 @@
 {
  "name": "Perahu Iqra",
  "short_name": "Perahu Iqra",
- "description": "Permainan belajar mengaji ikut susunan Iqra 1 hingga 6. Dengar, cari lampu huruf, dayung sampai ke surau.",
+ "description": "Permainan belajar mengaji ikut susunan Iqra 1 hingga 6, kemudian surah pendek. Dengar, cari lampu huruf, dayung sampai ke surau.",
  "lang": "ms",
  "start_url": "./",
  "scope": "./",
