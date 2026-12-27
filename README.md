@@ -10,4 +10,6 @@ The stages follow the order of the Iqra method by Ustaz As'ad Humam. The drills 
 
 Quran text: Uthmani, Medina mushaf, from the Quranic Universal Library (qul.tarteel.ai).
 
+3D: three.js (MIT). Robots are original designs.
+
 Fonts: Perahu Naskh and Perahu Quran are Scheherazade New and Amiri Quran with the vowel marks coloured; with Baloo 2, all under the SIL Open Font License.
