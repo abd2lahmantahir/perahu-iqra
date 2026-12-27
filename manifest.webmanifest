@@ -1,0 +1,32 @@
+{
+ "name": "Perahu Iqra",
+ "short_name": "Perahu Iqra",
+ "description": "Permainan belajar mengaji ikut susunan Iqra 1 hingga 6. Dengar, cari lampu huruf, dayung sampai ke surau.",
+ "lang": "ms",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0e4656",
+ "theme_color": "#0e4656",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
